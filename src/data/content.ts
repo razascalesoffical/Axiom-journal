@@ -68,22 +68,22 @@ export const FOOTER_LINKS: readonly FooterLink[] = [
 
 export const INSTAGRAM_ACCOUNTS: readonly InstagramAccount[] = [
   {
-    handle: '@axiomcorp2',
+    handle: '@axiomcooperation',
     name: 'Axiom Cooperation',
     description: 'Official corporate parent company & technology division.',
-    url: 'https://instagram.com/axiomcorp2'
+    url: 'https://instagram.com/axiomcooperation'
   },
   {
-    handle: '@axiomcorp1',
+    handle: '@myaxiomjournal',
     name: 'Axiom Trading Journal',
     description: 'Trading journal updates, analytics features, & trade reviews.',
-    url: 'https://instagram.com/axiomcorp1'
+    url: 'https://instagram.com/myaxiomjournal'
   },
   {
-    handle: '@axiomcorp0',
+    handle: '@axiommarketingaganecy',
     name: 'Axiom Marketing Agency',
     description: 'Digital branding, growth, and media marketing.',
-    url: 'https://instagram.com/axiomcorp0'
+    url: 'https://instagram.com/axiommarketingaganecy'
   }
 ] as const;
 
