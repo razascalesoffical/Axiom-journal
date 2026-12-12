@@ -198,7 +198,7 @@ export default function App() {
               [BUSINESS MODEL]
             </h2>
             <p className="mb-4 text-justify leading-[1.45]">
-              Axiom Trading Journal is operated as an individual software business by Ali Raza, based in Pakistan. Revenue comes entirely from optional monthly subscription payments.
+              Axiom Trading Journal is a product of Axiom Cooperation&apos;s Technology division, founded and operated by Ali Raza in Pakistan. Revenue comes entirely from optional monthly subscription payments.
             </p>
             <button
               type="button"
