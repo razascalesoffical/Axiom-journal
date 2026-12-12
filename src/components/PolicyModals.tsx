@@ -256,7 +256,7 @@ export function PolicyModals({ activeModal, onClose }: PolicyModalsProps) {
           <section>
             <SectionHeading variant="primary">Business Model</SectionHeading>
             <p className="text-justify text-[#dddddd]">
-              Axiom Trading Journal is operated as an individual/sole-proprietor software business by Ali Raza under Axiom Cooperation&apos;s Technology division, based in Pakistan. Revenue comes entirely from recurring monthly subscription payments made by customers through the in-app &ldquo;Upgrade&rdquo; flow described above. There are no physical products, no inventory, and no shipping involved — the service is delivered entirely online.
+              Axiom Trading Journal is a product of Axiom Cooperation&apos;s Technology division. Axiom Cooperation is the trade name under which Ali Raza operates the business from Pakistan. Revenue comes entirely from recurring monthly subscription payments made by customers through the in-app &ldquo;Upgrade&rdquo; flow described above. There are no physical products, no inventory, and no shipping involved — the service is delivered entirely online.
             </p>
           </section>
 
