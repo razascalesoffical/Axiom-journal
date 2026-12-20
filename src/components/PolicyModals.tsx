@@ -390,13 +390,13 @@ export function PolicyModals({ activeModal, onClose }: PolicyModalsProps) {
       </PolicyModal>
 
       <PolicyModal
-        title="Official Instagram Channels"
+        title="Official Instagram Channel"
         isOpen={activeModal === 'instagram'}
         onClose={onClose}
       >
         <div className="flex flex-col gap-6 text-[12px] leading-relaxed">
           <p className="text-[#dddddd]">
-            Connect with Axiom Cooperation across our three verified Instagram channels:
+            Connect with Axiom Cooperation on our verified Instagram channel:
           </p>
 
           <div className="flex flex-col gap-4">
