@@ -47,7 +47,7 @@ export const DISCORD_INVITE_URL = 'https://discord.com/invite/QmE5Ujv5J' as cons
 
 export const NAV_ACTIONS: readonly NavAction[] = [
   { id: 'discord', label: 'Discord', kind: 'external', href: DISCORD_INVITE_URL },
-  { id: 'instagram', label: 'Instagram (3)', kind: 'modal', modal: 'instagram' },
+  { id: 'instagram', label: 'Instagram', kind: 'modal', modal: 'instagram' },
   { id: 'blog', label: 'Blog', kind: 'modal', modal: 'blog' },
   { id: 'about', label: 'About', kind: 'modal', modal: 'about' },
   { id: 'business', label: 'Business Model', kind: 'modal', modal: 'business' },
@@ -57,7 +57,7 @@ export const NAV_ACTIONS: readonly NavAction[] = [
 
 export const FOOTER_LINKS: readonly FooterLink[] = [
   { id: 'footer-discord', label: 'Discord', kind: 'external', href: DISCORD_INVITE_URL },
-  { id: 'footer-instagram', label: 'Instagram (3)', kind: 'modal', modal: 'instagram' },
+  { id: 'footer-instagram', label: 'Instagram', kind: 'modal', modal: 'instagram' },
   { id: 'footer-blog', label: 'Blog', kind: 'modal', modal: 'blog' },
   { id: 'footer-business', label: 'Business Model', kind: 'modal', modal: 'business' },
   { id: 'footer-privacy', label: 'Privacy Policy', kind: 'modal', modal: 'privacy' },
@@ -68,22 +68,10 @@ export const FOOTER_LINKS: readonly FooterLink[] = [
 
 export const INSTAGRAM_ACCOUNTS: readonly InstagramAccount[] = [
   {
-    handle: '@axiomcooperation',
-    name: 'Axiom Cooperation',
-    description: 'Official corporate parent company & technology division.',
-    url: 'https://instagram.com/axiomcooperation'
-  },
-  {
     handle: '@myaxiomjournal',
     name: 'Axiom Trading Journal',
     description: 'Trading journal updates, analytics features, & trade reviews.',
     url: 'https://instagram.com/myaxiomjournal'
-  },
-  {
-    handle: '@axiommarketingaganecy',
-    name: 'Axiom Marketing Agency',
-    description: 'Digital branding, growth, and media marketing.',
-    url: 'https://instagram.com/axiommarketingaganecy'
   }
 ] as const;
 
